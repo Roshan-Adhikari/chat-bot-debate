@@ -1,0 +1,6 @@
+streamlit
+openai
+pdfplumber
+PyPDF2
+numpy
+python-docx
